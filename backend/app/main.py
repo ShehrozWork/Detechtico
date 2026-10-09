@@ -24,6 +24,8 @@ from app.routers.transactions import router as transactions_router
 from app.routers.webhooks import router as webhooks_router
 from app.services.jobs import recover_stale_jobs
 from app.middleware import (
+import utils.transport
+import utils.session
     GlobalRateLimitMiddleware,
     OriginGuardMiddleware,
     SecurityHeadersMiddleware,
